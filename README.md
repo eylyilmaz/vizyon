@@ -2,6 +2,8 @@
 
 Film ve dizileri keşfetmek, türe göre filtrelemek ve “Ne İzlesem?” sihirbazıyla öneri bulmak için hazırlanmış sade bir web uygulaması. Saf HTML, CSS ve JavaScript ile yazıldı; kurulum, sunucu veya veritabanı gerektirmez. İçerik ve puanlar [TMDB](https://www.themoviedb.org/) API'sinden gelir.
 
+**Canlı site:** https://eylyilmaz.github.io/vizyon/
+
 > Bu, uygulamanın **girişsiz (statik)** sürümüdür. Kullanıcı hesabı, MySQL veritabanı, bölüm takibi ve özel listeler içeren sürüm için: [vizyon-v2](https://github.com/eylyilmaz/vizyon-v2)
 
 ## Özellikler
